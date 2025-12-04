@@ -1,0 +1,23 @@
+{
+  "name": "shopeasy",
+  "version": "1.0.0",
+  "description": "Ecommerce App",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HarishHaks/shopeasy.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/HarishHaks/shopeasy/issues"
+  },
+  "homepage": "https://github.com/HarishHaks/shopeasy#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
